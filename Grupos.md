@@ -1,70 +1,78 @@
 
 # Grupo 1
 
-Ana Paula 
+Ana Paula Teodoro de Matos
 
-Andreia
+Andreia Alves de Souza Silva
 
-Carlos
+Carlos Henrique Oliveira Antunes
 
-Laila Cristina
+Laila Cristina Pereira
 
-Welliton
+Welliton dos Santos Silva
 
 # Grupo 2
 
-Andressa Soares
+Andressa Viana Soares
 
-Bruno Qualhato
+Bruno de Souza Qualhato
 
-Denis Martins
+Denis Vitoriano Martins
 
-Eduardo Monteiro
+Eduardo Monteiro Andrade
 
-Luana Queiros
+Luana Queirós Faria
+
 
 # Grupo 3
 
-Bruno Geovane
 
-Gabriel Costa
+Daniel de Paula Rodrigues
 
-Matheus Henrique
+Gabriel Costa Silva
 
-Patrícia Mesquita
+Matheus Henrique Passos de Oliveira
 
-Vitor Henrique
+Patricia Pereira de Mesquita
+
+Vítor Henrique Rezende Feliciano
+
 
 # Grupo 4 
 
-Ana Luisa 
+Ana Luiza Gomes de Souza
 
-Alexandre 
+Alexandre Ferreira Lopes
 
-Antônio
+Antonio de Matos Tavares
 
-Samuel 
+Darvesson Ferreira da Silva
+
+Samuel Rocha de Carvalho
+
 
 # Grupo 5
 
-João Neto
+João Crisostomo de Siqueira Neto
 
-Pedro Henrique
+Pedro Henrique Magalhaes de Oliveira
 
-Antonelli
+Antonelly Parreira Batista
 
-Wagner
+Wagner Martins Rocha
 
-Clenilson
+Clenilson Crisóstomo Sobrinho
 
 # Grupo 6
 
-Ruan Miller
+Ruan Miller Mendes Lima Fonseca
 
-Marco Aurélio
+Marco Aurélio Rodrigues Pereira
 
-Leonardo Cordeiro
+Leonardo Cordeiro de Souza Silva
 
-Gilson Soares
+Gilson Soares de Sousa
 
-Bruno Geovane
+Bruno Geovane Barros Alves
+
+Juliana Maciel Gomes
