@@ -1,3 +1,4 @@
+
 # Grupo 1
 
 Ana Paula 
@@ -67,15 +68,3 @@ Leonardo Cordeiro
 Gilson Soares
 
 Bruno Geovane
-
-# Grupo 7
-
-Laila
-
-Ana Paula
-
-Carlos
-
-Andreia
-
-Welliton
